@@ -1,0 +1,356 @@
+{
+  "info": {
+    "_postman_id": "c6d5ebc5-595b-40e0-8605-7f1270536f49",
+    "name": "APIS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60413127",
+    "_collection_link": "https://go.postman.co/collection/60413127-c6d5ebc5-595b-40e0-8605-7f1270536f49?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "createtasks",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "[\r\n    {\r\n        \"title\": \"Create a Comic Book\",\r\n        \"description\": \"Write a superhero story and illustrate comic characters\",\r\n        \"isCompleted\": false,\r\n        \"dueDate\": \"2026-12-28\"\r\n    },\r\n    {\r\n        \"title\": \"Attend a Pottery Workshop\",\r\n        \"description\": \"Learn pottery techniques and make a clay cup\",\r\n        \"isCompleted\": true,\r\n        \"dueDate\": \"2026-12-12\"\r\n    },\r\n    {\r\n        \"title\": \"Organize a Cultural Festival\",\r\n        \"description\": \"Arrange traditional music, dance and food stalls\",\r\n        \"isCompleted\": false,\r\n        \"dueDate\": \"2027-01-05\"\r\n    },\r\n    {\r\n        \"title\": \"Repair an Old Radio\",\r\n        \"description\": \"Replace damaged components and restore the radio\",\r\n        \"isCompleted\": true,\r\n        \"dueDate\": \"2026-12-13\"\r\n    },\r\n    {\r\n        \"title\": \"Create a Bird Watching Journal\",\r\n        \"description\": \"Identify local birds and record their characteristics\",\r\n        \"isCompleted\": false,\r\n        \"dueDate\": \"2027-01-12\"\r\n    },\r\n    {\r\n        \"title\": \"Decorate a Study Corner\",\r\n        \"description\": \"Install shelves, arrange books and add desk lighting\",\r\n        \"isCompleted\": true,\r\n        \"dueDate\": \"2026-12-14\"\r\n    }\r\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5007/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getalltaskbyid",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getttaskbyid",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b97",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b97"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getcompletedtasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks?completed=true",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks"
+          ],
+          "query": [
+            {
+              "key": "completed",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getincompletedtasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks?completed=false",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks"
+          ],
+          "query": [
+            {
+              "key": "completed",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "beforeupdatetasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b99",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatetasks",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"update completed\",\r\n    \"description\": \"update completed task\",\r\n    \"isCompleted\": true,\r\n    \"dueDate\":\"2023-10-10\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b99",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Afterupdatetask",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b99",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "beforedeletetask",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b99",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletetask",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b99",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Afterdeltask",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/6b1f8830bb5b80ee9e8b7b99",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "6b1f8830bb5b80ee9e8b7b99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "testmissingval",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"description\": \"testing purpose\",\r\n    \"isCompleted\":true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5007/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "lengthval",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"description\":\"djbsdfbsdufsudfvusdfuysdfusvduysudbusdfuyvuyszdvubzdsvujbsdjvbdsjvbjdbvdsbjvbdsjvbjdsbvjfbjvbdfjvbdjf\",\r\n    \"isCompleted\":false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5007/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "invalidtestid",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5007/api/tasks/12345678",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5007",
+          "path": [
+            "api",
+            "tasks",
+            "12345678"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
